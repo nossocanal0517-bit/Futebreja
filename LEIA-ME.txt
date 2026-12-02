@@ -1,0 +1,6 @@
+1) Crie conta gratis em github.com e um repositorio novo (New repository).
+2) Clique em "uploading an existing file" e arraste TUDO desta pasta (inclusive a pasta .github e a pasta www).
+3) Clique em Commit changes.
+4) Aba "Actions" > "Build APK" > espere ficar verde (uns 5 min).
+5) Clique na execucao > "Artifacts" > Futebreja-APK > baixa o zip > dentro tem o app-debug.apk.
+6) Passa pro celular e instala (permita "fontes desconhecidas"). Funciona 100% sem internet.
